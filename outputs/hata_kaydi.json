@@ -1,0 +1,41 @@
+{
+  "calisma_zamani": "2026-12-24T13:26:50",
+  "toplam_istek": 12,
+  "senaryolar": [
+    {
+      "senaryo": "Yanlış adres (404)",
+      "adres": "https://api.open-meteo.com/v1/yanlis",
+      "durum_kodu": 404,
+      "deneme_sayisi": 1,
+      "mesaj": "Bulunamadı: adres yanlış."
+    },
+    {
+      "senaryo": "Hatalı parametre (400)",
+      "adres": "https://api.open-meteo.com/v1/forecast",
+      "durum_kodu": 400,
+      "deneme_sayisi": 1,
+      "mesaj": "Hatalı istek: parametreleri kontrol edin."
+    },
+    {
+      "senaryo": "Çok fazla istek (429)",
+      "adres": "https://httpbin.org/status/429",
+      "durum_kodu": 429,
+      "deneme_sayisi": 3,
+      "mesaj": "Çok fazla istek gönderildi: biraz bekleyin."
+    },
+    {
+      "senaryo": "Sunucu hatası (503)",
+      "adres": "https://httpbin.org/status/503",
+      "durum_kodu": 503,
+      "deneme_sayisi": 3,
+      "mesaj": "Sunucu hatası: sorun karşı tarafta."
+    },
+    {
+      "senaryo": "Zaman aşımı",
+      "adres": "https://api.open-meteo.com/v1/forecast",
+      "durum_kodu": null,
+      "deneme_sayisi": 3,
+      "mesaj": "Zaman aşımı: sunucu süresinde cevap vermedi."
+    }
+  ]
+}
